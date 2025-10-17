@@ -1,0 +1,7 @@
+# Ignore all files in signedDocuments and unsignedDocuments
+signedDocuments/*
+unsignedDocuments/*
+
+# But do not ignore the folders themselves
+!signedDocuments/
+!unsignedDocuments/
